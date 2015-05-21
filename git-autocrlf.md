@@ -29,7 +29,7 @@ Linux或Mac系统使用LF作为行结束符，因此你不想 Git 在签出文�
 2. 修改eclipse设置 windows>General> workspace  下 new text file line delimiter 选择Unix。
 3. 已有的项目可能已经存在换行符不同的问题需要修正一下。
 	如果当前开发有多个分支且各分支不同步，需要每个分支进行一次转换：选中项目  file> convert line delimiter to > Unix ，创建新的commit；
-	如果只有一个分支或多个分支处于同一节点。可以从master切换一个新分支，进行第2步的修改操作，然后commit ，将此分支合并到所有分支。
+	如果只有一个分支或多个分支处于同一节点。可以从master切换一个新分支，进行第2步的修改操作，然后commit ，将此分支合并到所有分支（如果合并不行就每个分支都转换一遍换行符）。
 4.  将修改过的分支push到gitlab，其他成员更新代码即可。
 
 (ps:由于每个人系统不同，可能出现更新完代码换行符不变，这时以服务器上的代码为准重新clone一份最新代码即可)
